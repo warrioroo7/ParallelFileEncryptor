@@ -166,12 +166,3 @@ Outputs are written alongside originals as `*.enc` or `*.dec` extensions.
 * **GPU Offload** for CryptoEngine
 
 ---
-
-## 🤝 Contributing
-
-1. Fork the repo
-2. Create a feature branch (`git checkout -b feat/your-feature`)
-3. Commit your changes
-4. Open a PR against `main`
-
-Please adhere to the existing code style and add tests in `test/`!
